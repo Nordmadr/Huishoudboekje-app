@@ -9,6 +9,13 @@ Voor Windows 10 en 11. Werkt niet op een telefoon.
 
 ![Het overzicht van de app met cijfers van een verzonnen huishouden](voorbeeld.png)
 
+## Bekijk de app in één minuut
+
+![Demo van de app: importeren, indelen, overzicht, verloop, potjes en budget](demo.gif)
+
+De demo heeft geen geluid en alle cijfers zijn verzonnen. Liever scherper of schermvullend?
+[Bekijk de video](Huishoudboekje-demo.mp4).
+
 ## Zo begin je
 
 1. **Pak de zip helemaal uit.** Klik er met rechts op, kies *Alles uitpakken* en kies een eigen map, bijvoorbeeld
