@@ -26,10 +26,12 @@ De volledige handleiding zit in de zip: `LEESMIJ.md`. Die open je met Kladblok.
 
 - Alles staat in één bestand, `data.json`, in de map van de app. De app stuurt je gegevens nergens heen. Hij haalt
   alleen lettertypen van internet.
+- De app maakt vanzelf back-ups in de map `backups`. Kopieer die map af en toe naar een USB-stick. Zo heb je je
+  gegevens nog als je computer kapotgaat.
 - Geef nooit je eigen map door, want daar staan je bankgegevens in. Stuur anderen de link naar deze pagina.
 - Maakt OneDrive een back-up van je map Documenten, dan staat er ook een kopie van je gegevens in jouw OneDrive.
 
 ## Nieuwe versie
 
-Sluit de app, download de zip opnieuw, pak hem uit over je bestaande map en kies voor vervangen. Je gegevens blijven
-staan, want `data.json` zit niet in de zip.
+Sluit de app, download de zip opnieuw, pak hem uit over je bestaande map en kies voor vervangen. Je gegevens en
+back-ups blijven staan, want die zitten niet in de zip.
