@@ -14,7 +14,7 @@ Voor Windows 10 en 11. Werkt niet op een telefoon.
 ![Demo van de app: importeren, indelen, overzicht, verloop, potjes en budget](demo.gif)
 
 De demo heeft geen geluid en alle cijfers zijn verzonnen. Liever scherper of schermvullend?
-[Bekijk de video](Huishoudboekje-demo.mp4).
+[Download de video](https://github.com/Nordmadr/Huishoudboekje-app/raw/main/Huishoudboekje-demo.mp4) (4 MB).
 
 ## Zo begin je
 
